@@ -16,12 +16,12 @@ export const challenges = [
   },
   {
     number: "02",
-    slug: "startup-funding",
-    title: "Startup Funding",
+    slug: "portfolio-planning",
+    title: "Portfolio Planning",
     status: "Active",
-    description: "Using funding-round data from startups worldwide to predict which ones succeed and to support investment decisions.",
-    topics: ["Machine learning", "Decision making", "Venture data"],
-    art: { src: "art/startup-funding.svg", alt: "Funding rounds from seed to exit, with fewer startups reaching each round" }
+    description: "Using financial data from public companies to predict peer performance and bankruptcy risk, and to plan tailored investment portfolios.",
+    topics: ["Machine learning", "Decision making", "Public companies"],
+    art: { src: "art/portfolio-planning.svg", alt: "Public company data feeding performance and bankruptcy models into a tailored portfolio allocation" }
   },
   {
     number: "03",

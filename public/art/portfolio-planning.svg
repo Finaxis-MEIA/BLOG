@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Public company data feeding performance and bankruptcy models into a tailored portfolio allocation">
+  <defs>
+    <linearGradient id="risk" x1="0" x2="1"><stop stop-color="#4cc9f0"/><stop offset=".6" stop-color="#2478ff"/><stop offset="1" stop-color="#ff8a8a"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5z" fill="#9fbbe3"/></marker>
+  </defs>
+  <rect width="800" height="600" rx="20" fill="#0b2a4a"/>
+  <g font-family="Manrope,Arial,sans-serif" fill="#f7faff">
+    <rect x="48" y="206" width="168" height="184" rx="10" fill="none" stroke="#9fbbe3" stroke-opacity=".6" stroke-width="2"/>
+    <text x="68" y="244" font-size="19" font-weight="700">Public</text>
+    <text x="68" y="268" font-size="19" font-weight="700">companies</text>
+    <g font-size="14" fill="#b8cde5">
+      <rect x="68" y="288" width="128" height="24" rx="6" fill="#2478ff" fill-opacity=".22"/>
+      <text x="80" y="305">Financials</text>
+      <rect x="68" y="320" width="128" height="24" rx="6" fill="#2478ff" fill-opacity=".22"/>
+      <text x="80" y="337">Stock prices</text>
+      <rect x="68" y="352" width="128" height="24" rx="6" fill="#2478ff" fill-opacity=".22"/>
+      <text x="80" y="369">Macro &amp; events</text>
+    </g>
+
+    <path d="M224 278c30 0 30-78 58-78M224 318c30 0 30 78 58 78" fill="none" stroke="#9fbbe3" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="292" y="130" width="204" height="140" rx="10" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="2"/>
+    <text x="312" y="164" font-size="18" font-weight="700" fill="#4cc9f0">Peer ranking</text>
+    <g fill="#4cc9f0">
+      <rect x="312" y="184" width="152" height="10" rx="5"/>
+      <rect x="312" y="206" width="122" height="10" rx="5" fill-opacity=".8"/>
+      <rect x="312" y="228" width="90" height="10" rx="5" fill-opacity=".55"/>
+      <rect x="312" y="250" width="56" height="10" rx="5" fill-opacity=".35"/>
+    </g>
+
+    <rect x="292" y="326" width="204" height="140" rx="10" fill="none" stroke="#ff8a8a" stroke-opacity=".65" stroke-width="2"/>
+    <text x="312" y="360" font-size="18" font-weight="700" fill="#ff8a8a">Bankruptcy risk</text>
+    <rect x="312" y="388" width="164" height="18" rx="9" fill="url(#risk)"/>
+    <circle cx="356" cy="397" r="9" fill="#0b2a4a" stroke="#f7faff" stroke-width="3"/>
+    <text x="312" y="438" font-size="14" fill="#9fbbe3">low risk</text>
+    <text x="418" y="438" font-size="14" fill="#ff8a8a">distress</text>
+
+    <path d="M504 200c30 0 30 78 58 78M504 396c30 0 30-78 58-78" fill="none" stroke="#9fbbe3" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="572" y="176" width="180" height="244" rx="10" fill="none" stroke="#9fbbe3" stroke-opacity=".6" stroke-width="2"/>
+    <text x="592" y="212" font-size="19" font-weight="700">Portfolio</text>
+    <text x="592" y="234" font-size="14" fill="#9fbbe3">matched to profile</text>
+    <g font-size="13" fill="#b8cde5">
+      <rect x="592" y="258" width="140" height="12" rx="6" fill="#9fbbe3" fill-opacity=".18"/>
+      <rect x="592" y="258" width="104" height="12" rx="6" fill="#4cc9f0"/>
+      <text x="592" y="286">Core equities</text>
+
+      <rect x="592" y="302" width="140" height="12" rx="6" fill="#9fbbe3" fill-opacity=".18"/>
+      <rect x="592" y="302" width="76" height="12" rx="6" fill="#2478ff"/>
+      <text x="592" y="330">Growth peers</text>
+
+      <rect x="592" y="346" width="140" height="12" rx="6" fill="#9fbbe3" fill-opacity=".18"/>
+      <rect x="592" y="346" width="48" height="12" rx="6" fill="#9fbbe3"/>
+      <text x="592" y="374">Defensive</text>
+    </g>
+
+    <text x="48" y="560" font-size="16" fill="#9fbbe3" fill-opacity=".8">Public company signals combined with investor profiles to plan portfolios</text>
+  </g>
+</svg>

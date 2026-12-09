@@ -1,6 +1,6 @@
 ---
 title: "Defining the idea and hunting for data"
-challenge: "startup-funding"
+challenge: "portfolio-planning"
 week: 1
 date: 2026-11-16
 authors: ["member-1", "member-2", "member-3", "member-4", "member-5"]

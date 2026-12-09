@@ -1,6 +1,6 @@
 ---
 title: "Finishing the dataset, starting the models and the frontend"
-challenge: "startup-funding"
+challenge: "portfolio-planning"
 week: 3
 date: 2026-11-30
 authors: ["member-1", "member-2", "member-3", "member-4", "member-5"]

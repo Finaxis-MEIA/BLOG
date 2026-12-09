@@ -1,6 +1,6 @@
 ---
 title: "Switching to public companies"
-challenge: "startup-funding"
+challenge: "portfolio-planning"
 week: 2
 date: 2026-11-23
 authors: ["member-1", "member-2", "member-3", "member-4", "member-5"]
